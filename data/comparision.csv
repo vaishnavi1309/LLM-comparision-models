@@ -1,0 +1,4 @@
+Model,Prompt,Response,Timestamp
+chatgpt,hello,"Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",2026-01-08 10:05:35
+gemini,hello,Hello! How can I help you today?,2026-01-08 10:05:35
+llama,hello,Hello. Is there something I can help you with or would you like to chat?,2026-01-08 10:05:35

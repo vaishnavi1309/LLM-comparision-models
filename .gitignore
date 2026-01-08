@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc 
+dataa/metrics/*.csv
+data/comparision_reports/*.csv

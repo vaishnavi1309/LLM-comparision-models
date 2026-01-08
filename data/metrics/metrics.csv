@@ -1,0 +1,4 @@
+timestamp,model,latency,response_length
+1767846925.8454118,gemini,2.121,32
+1767846926.3226767,llama,2.597,72
+1767846935.3281384,chatgpt,11.61,317
